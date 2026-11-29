@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soul Studio™ — Peace Within</title><meta name="description" content="Restless? Peace is not found. It is restored. Body first. Breath next. Stillness follows.">
+<link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="assets/ss.css"></head>
+<body>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="rv">
+        <p class="eyebrow">Soul Studio™ · Peace Within</p>
+        <h1 class="grad-text">Restless?</h1>
+        <p class="promise">Peace is not found. It is restored.</p>
+        <p class="ladder">Body first. Breath next. Stillness follows.</p>
+        <a class="btn" href="#quiz">Find your place</a>
+        <span class="ctx">Four questions. One minute. A practice to begin with.</span>
+      </div>
+      <div class="rv" id="homeVideo"></div>
+    </div>
+  </section>
+
+  <section id="states" class="alt">
+    <div class="wrap">
+      <p class="eyebrow rv">Where you are</p>
+      <h2 class="rv">Restlessness has more than one face.</h2>
+      <p class="lead narrow rv">Some of us are heavy. Some of us cannot stop. Most of us move between the two. Which sounds like you today?</p>
+      <div class="states" id="stateCards"></div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <p class="eyebrow rv">The library</p>
+      <h2 class="rv">Every course. Episode one, free.</h2>
+      <p class="lead narrow rv">Eleven courses, each on one thing. Watch the first episode of any of them. Practise it today.</p>
+      <div class="filters rv" id="libFilters"></div>
+      <div id="rail"></div>
+      <p class="plain">Each episode comes with its notes, what to feel for, a practice tool and a card to keep.</p>
+    </div>
+  </section>
+
+  <section id="quiz" class="alt">
+    <div class="wrap">
+      <p class="eyebrow center rv">Where to begin</p>
+      <h2 class="center rv">Four questions. Honest answers.</h2>
+      <div class="quiz rv" aria-live="polite">
+        <div class="progress"><i id="bar"></i></div>
+        <div class="qstep on" data-q="body"><h3>Is your body the thing in the way?</h3><div class="opts">
+          <button class="opt" data-a="yes">Yes. It feels tight, or it feels weak.</button><button class="opt" data-a="no">Not really. It is something else.</button></div></div>
+        <div class="qstep" data-q="energy"><h3>At the end of most days, your body is…</h3><div class="opts">
+          <button class="opt" data-a="low">Heavy. I could sleep anywhere.</button><button class="opt" data-a="high">Busy. It still wants to move.</button></div></div>
+        <div class="qstep" data-q="mind"><h3>And your mind is…</h3><div class="opts">
+          <button class="opt" data-a="foggy">Foggy. Slow to start, quick to switch off.</button><button class="opt" data-a="noisy">Noisy. It keeps talking after the lights go out.</button></div></div>
+        <div class="qstep" data-q="check"><h3>When you finally stop, what is left?</h3><div class="opts">
+          <button class="opt" data-a="tired">Tiredness.</button><button class="opt" data-a="wired">A buzz that will not settle.</button><button class="opt" data-a="empty">A list, done, and a quiet sense of “is that it”.</button></div></div>
+        <div class="qstep" data-q="result" id="result"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap">
+      <p class="eyebrow rv">Practise with us</p>
+      <h2 class="rv">Habits for little. Depth when you want it.</h2>
+      <p class="lead narrow rv">Daily practice should never be expensive. A focused course costs more, and pays you back for every day you show up.</p>
+      <div class="tiers">
+        <div class="tier rv"><p class="tag">Start here</p><h3>Free</h3><p class="price">₹0</p><p class="per">Always</p>
+          <ul><li>A ten-minute practice for your state</li><li>One live class every week</li><li>Episode one of every course</li></ul>
+          <a class="btn ghost" href="free.html">Start free</a><span class="ctx">No card. Leave any time.</span></div>
+        <div class="tier key rv"><p class="tag">The daily habit</p><h3>Live membership</h3><p class="price">₹1,000 <small>/ month</small></p><p class="per">₹3,000 for the first three months · GST included</p>
+          <ul><li>A live class every day, morning or evening</li><li>Small classes, so you are seen and corrected</li><li><strong>Attend 80% in three months, and the fourth is free</strong></li></ul>
+          <a class="btn" href="membership.html">See the class</a><span class="ctx">Three months, then month by month.</span></div>
+        <div class="tier rv"><p class="tag">Pointed work</p><h3>Courses</h3><p class="price">₹5,001 <small>· 21 days</small></p><p class="per">₹10,001 · 48 days · GST included</p>
+          <ul><li>One problem, one course, every day</li><li>Recorded, so you practise at your hour</li><li><strong>₹100 back for every day in a row</strong></li></ul>
+          <a class="btn ghost" href="courses.html">See the courses</a><span class="ctx">Six for the body. Three for the breath. Two for stillness.</span></div>
+      </div>
+      <p class="plain">Every price includes GST. No ₹999 tricks, no hidden fees. What you see is what you pay.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap reward">
+      <div class="rv"><p class="eyebrow">Paid to practise</p><h2>Show up. Get paid back.</h2>
+        <p class="lead">Every day in a row you practise a course, ₹100 comes back to you.</p>
+        <ul class="rules"><li>Practise, then check in. That day earns ₹100.</li><li>Miss a day, and earning stops for that course. What you earned stays yours.</li><li>It comes back as credit for your membership or next course. Want cash instead? Ask, and it is refunded.</li></ul>
+        <p class="plain"><strong>The habit is the reward.</strong> The money only keeps count.</p></div>
+      <div class="rv" id="calc"></div>
+    </div>
+  </section>
+
+  <section id="deeper">
+    <div class="wrap">
+      <p class="eyebrow rv">Go deeper</p>
+      <h2 class="rv">Three days. A few days away. The reasons why.</h2>
+      <div class="cards">
+        <div class="wcard rv"><div class="meta"><span>Online · 3 days · live</span></div><h3>Workshops</h3><p class="sub">One state, three days, live. Long enough to change a habit.</p>
+          <a class="btn ghost" href="workshops.html" style="align-self:flex-start;margin-top:auto">See the workshops</a><span class="ctx">Switch off · Wake up · Sit still · Props at home</span></div>
+        <div class="wcard rv"><div class="meta"><span>In person · near Bangalore</span></div><h3>Retreats</h3><p class="sub">Go away. Come back with a practice strong enough to carry home.</p>
+          <a class="btn ghost" href="retreats.html" style="align-self:flex-start;margin-top:auto">See the retreats</a><span class="ctx">A weekend, or five days.</span></div>
+        <div class="wcard rv"><div class="meta"><span>Know more</span></div><h3>Why we practise this way</h3><p class="sub">Every practice has a reason. The body, the breath, science and the classical texts, on one question at a time.</p>
+          <a class="btn ghost" href="hub.html" style="align-self:flex-start;margin-top:auto">Ask a question</a><span class="ctx">Ten questions open. More each month.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="rv"><p class="eyebrow">Who teaches</p><h2>R Srinath</h2><p class="lead">Practising since seventeen. Teaching what was tested on himself first.</p></div>
+      <div class="rv"><p style="color:var(--ink-soft);margin-bottom:22px">Srinath left corporate marketing in 2024 to build Soul Studio. The method draws on daily Iyengar-based, props-supported yoga, breath work and long sitting practice. Nothing reaches you that he has not walked himself.</p>
+        <ul class="creds"><li>Daily practice in the Iyengar tradition</li><li>Advanced Teacher Training, The Yoga Institute, 2025</li><li>Sivananda Teacher Training, 2024</li><li>Three Vipassana courses, Goenka tradition</li><li>Sitting practice since the age of seventeen</li></ul></div>
+    </div>
+  </section>
+</main>
+<script src="assets/data.js"></script><script src="assets/ss.js"></script>
+<script>
+const {chrome,reveal,gate,videoBlock,library,reward,$,$$,esc,course}=SSUI, D=SS;
+chrome("home"); gate();
+videoBlock($("#homeVideo"), D.pageVideos.home, {next:{href:"free.html",label:"Start free",ctx:"A ten-minute practice and one live class a week. No card."}});
+$("#stateCards").innerHTML=[5,1,2,3,4].map(n=>`<button class="state rv" data-s="${n}">${esc(D.states[n])}</button>`).join("");
+$("#libFilters").innerHTML=`<button class="chip on" data-f="">All</button>`+D.layers.map(l=>`<button class="chip" data-f="${l.id}">${l.name} · ${l.n}</button>`).join("");
+$$("#libFilters .chip").forEach(c=>c.onclick=()=>{ $$("#libFilters .chip").forEach(x=>x.classList.toggle("on",x===c)); library($("#rail"),"rail",c.dataset.f||null); });
+library($("#rail"),"rail"); reward($("#calc"));
+
+/* quiz → state → matching free episodes */
+const R={5:["Tight is a body guarding. Weak is a body with nothing to lean on.","Support first. Effort later."],1:["Rest has not reached you. More sleep alone does not fix that.","Rest restores. Movement wakes."],
+ 2:["Your mind is doing its work, like a heart beats. Are you?","The body slows the mind. Never the other way round."],3:["Then we do not start by sitting.","Move first. Stillness follows."],4:["The list keeps going. You are allowed to stop before it does.","Done is not the same as whole."]};
+const steps=$$(".qstep"), bar=$("#bar"); let ans={};
+const show=n=>{steps.forEach(s=>s.classList.toggle("on",s.dataset.q===n)); bar.style.width={body:"10%",energy:"35%",mind:"60%",check:"85%",result:"100%"}[n];};
+function result(n){ $("#result").innerHTML=`<p class="eyebrow">Where you are</p><p class="phrase">${esc(D.states[n])}</p><p style="color:var(--ink-soft)">${R[n][0]}</p>
+  <p style="font-weight:600;margin:16px 0 22px">${R[n][1]}</p><p class="tag">Start with these, free</p><div id="qlib"></div>
+  <button class="chip" style="margin-top:16px" onclick="restart()">Answer again</button>`; show("result"); library($("#qlib"),"rail",n); }
+window.restart=()=>{ans={};show("body");};
+$$(".opt").forEach(b=>b.onclick=()=>{const q=b.closest(".qstep").dataset.q; ans[q]=b.dataset.a;
+  if(q==="body") return ans.body==="yes"?result(5):show("energy"); if(q==="energy") return show("mind"); if(q==="mind") return show("check");
+  result(ans.energy==="low"?(ans.mind==="noisy"||ans.check==="wired"?2:1):(ans.mind==="noisy"&&ans.check!=="empty"?3:4)); });
+$$(".state").forEach(b=>b.onclick=()=>{ result(+b.dataset.s); $("#quiz").scrollIntoView(); });
+show("body"); reveal();
+</script>
+</body></html>

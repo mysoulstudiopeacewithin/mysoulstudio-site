@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workshops · Soul Studio™ — Peace Within</title><link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="assets/ss.css"></head>
+<body>
+<main>
+  <section class="hero"><div class="wrap two">
+    <div class="rv"><p class="eyebrow">Online · three days</p><h2>Three days. One thing. Live.</h2>
+      <p class="lead">A short, live workshop on one state. Long enough to change a habit. Short enough to fit a week.</p>
+      <ul class="rules"><li>Live online, about an hour a day, with recordings to keep.</li><li>Small groups, so you are seen and corrected.</li><li>Dates and prices open soon. GST included, no ₹999 tricks.</li></ul></div>
+    <div class="rv" id="pv"></div></div></section>
+  <section class="alt"><div class="wrap">
+    <p class="eyebrow rv">Workshops</p><h2 class="rv">Choose the one that sounds like you.</h2>
+    <div class="cards" id="cards"></div></div></section>
+  <section><div class="wrap center"><div class="narrow rv"><p class="eyebrow">After three days</p><h2>Keep going, every day.</h2>
+    <p class="lead">The live membership is ₹1,000 a month. Attend 80% in three months, and the fourth is free.</p>
+    <a class="btn ghost" href="membership.html" style="margin-top:24px">See the class</a><span class="ctx">Or go deeper with a 21-day course.</span></div></div></section>
+</main>
+<script src="assets/data.js"></script><script src="assets/ss.js"></script>
+<script>const {chrome,reveal,videoBlock,interest,layerName,esc,$,$$}=SSUI, D=SS; chrome("workshops");
+videoBlock($("#pv"), D.pageVideos.workshops, {next:{href:"#cards",label:"See the workshops",ctx:"Four to start. Each one is three days, live."}});
+$("#cards").innerHTML=D.workshops.map(w=>`<div class="wcard rv" id="${w.id}"><div class="meta"><span>3 days · live online</span><span>${layerName(w.layer)}</span></div>
+  <h3>${esc(w.title)}</h3><p class="sub">${esc(w.sub)}</p><ul class="days">${w.days.map(d=>`<li>${esc(d)}</li>`).join("")}</ul><div class="int" data-w="${w.id}"></div></div>`).join("");
+$$(".int").forEach(el=>interest(el,el.dataset.w,"Tell me the dates")); reveal();</script>
+</body></html>

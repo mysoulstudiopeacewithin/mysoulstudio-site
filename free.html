@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free · Soul Studio™ — Peace Within</title><link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="assets/ss.css"></head>
+<body>
+<main>
+  <section class="hero"><div class="wrap two">
+    <div class="rv"><p class="eyebrow">Free, always</p><h2>Start where you are. Pay nothing.</h2>
+      <p class="lead">A ten-minute practice for your state. One live class every week. Episode one of every course.</p>
+      <ul class="rules"><li>No card, no trial that turns into a charge.</li><li>A live class every week, with props you already have at home.</li><li>One practice a week by email. Leave any time.</li></ul>
+      <a class="btn" href="#tagmango-free" style="margin-top:20px">Join free</a><span class="ctx">Takes a minute. Peace Within.</span></div>
+    <div class="rv" id="pv"></div></div></section>
+
+  <section class="alt"><div class="wrap">
+    <p class="eyebrow rv">The free library</p><h2 class="rv">Eleven first episodes. All yours.</h2>
+    <p class="lead narrow rv">Pick the one that sounds like today.</p><div style="margin-top:34px" id="grid"></div></div></section>
+
+  <section><div class="wrap center"><div class="narrow rv"><p class="eyebrow">When free is not enough</p><h2>Every day, live, for ₹1,000 a month.</h2>
+    <p class="lead">Attend 80% of classes in three months, and the fourth month is free.</p><a class="btn" href="membership.html" style="margin-top:26px">See the class</a><span class="ctx">GST included. No ₹999 tricks.</span></div></div></section>
+</main>
+<script src="assets/data.js"></script><script src="assets/ss.js"></script>
+<script>const {chrome,reveal,videoBlock,library,$}=SSUI; chrome("free");
+videoBlock($("#pv"), SS.pageVideos.free, {next:{href:"#tagmango-free",label:"Join free",ctx:"The weekly class link comes by email."}});
+library($("#grid"),"grid"); reveal();</script>
+</body></html>
