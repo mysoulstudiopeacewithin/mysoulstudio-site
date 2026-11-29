@@ -136,4 +136,4 @@ SS.pageVideos.retreats = { id:"retreats", title:"A morning at the retreat.", len
   transcript:"We begin before the day has a chance to begin for us…" };
 SS.why.workshops = ["why-body-first","five-states"]; SS.why.retreats = ["peace-path","rest-not-sleep"];
 
-SS.collect = { form: "", email: "", what: "", page: "" };
+SS.collect = { form: "https://docs.google.com/forms/d/e/1FAIpQLSfQG_y69epiTElD9pdb3fNTfXtnhi4jZiSqM4dcA120RqofBg/viewform", email: "entry.1004507922", what: "entry.603518015", page: "entry.282333094" };
