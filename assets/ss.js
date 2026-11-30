@@ -113,6 +113,7 @@ function videoBlock(el, v, o={}){
       ${v.src?`<video preload="none" playsinline src="${v.src}"></video>`:""}<div class="play"></div><span class="pfree">Free</span><span class="pmeta">${esc(v.len)}${o.ep?" · "+esc(o.ep):""}</span>
       <div class="soon"><p>This video is being recorded.</p><span>Leave your email below and it reaches you first.</span></div></div>
     <div class="vhead"><h3>${esc(v.title)}</h3><p>${esc(v.hook||"")}</p></div>
+    <button class="vmore" type="button">Notes, practice tool and card</button>
     <div class="tabs">${["In this video","Feel for","Try it now","Practice card","Transcript","Why we did this"].map((t,i)=>`<button class="${i?"":"on"}" data-i="${i}">${t}</button>`).join("")}</div>
     <div class="pane on"><ol>${v.keynotes.map(k=>`<li>${esc(k)}</li>`).join("")}</ol></div>
     <div class="pane"><ul>${v.feel.map(k=>`<li>${esc(k)}</li>`).join("")}</ul><p class="ctx">Each practice names something you can feel. If you feel it, it is working.</p></div>
@@ -129,6 +130,7 @@ function videoBlock(el, v, o={}){
     <div class="capture"><strong>Want the next one?</strong> One practice a week, in your inbox. <form><input type="email" required placeholder="Your email" aria-label="Your email"><button class="btn sm">Send me one</button></form></div>
   </div>`;
   const root = $("#"+id), pl = $(".player", root);
+  $(".vmore", root).onclick = () => root.classList.add("open");
   $$(".tabs button", root).forEach(b => b.onclick = () => { $$(".tabs button",root).forEach(x=>x.classList.toggle("on",x===b)); $$(".pane",root).forEach((p,i)=>p.classList.toggle("on", i==+b.dataset.i)); });
   $$(".whyn", root).forEach(a => a.addEventListener("click", () => track("endcard_clicked",{video:v.id, node:a.dataset.n})));
   $(".capture form", root).addEventListener("submit", e => { e.preventDefault(); const f=e.currentTarget; collect($("input",f).value.trim(), "weekly:"+v.id);
