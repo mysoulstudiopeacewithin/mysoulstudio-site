@@ -1,138 +1,180 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Soul Studio™ — Peace Within</title><meta name="description" content="Restless? Peace is not found. It is restored. Body first. Breath next. Stillness follows.">
-<link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="assets/ss.css"></head>
-<body>
+<!DOCTYPE html>
+<html lang="en" data-theme="dawn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stressed? Take one breath with us · Soul Studio™ · Peace Within</title>
+<meta name="description" content="Stressed? Take one breath with us. Peace is not found. It is restored. Body first. Breath next. Stillness follows.">
+<link rel="canonical" href="https://mysoulstudio.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Soul Studio">
+<meta property="og:url" content="https://mysoulstudio.in/">
+<meta property="og:title" content="Take one breath with us. Peace Within.">
+<meta property="og:description" content="Stressed? Peace is not found. It is restored. Body first. Breath next. Stillness follows.">
+<meta property="og:image" content="https://mysoulstudio.in/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Take one breath with us. Peace Within.">
+<meta name="twitter:description" content="Stressed? Peace is not found. It is restored.">
+<meta name="twitter:image" content="https://mysoulstudio.in/assets/og.png">
+<meta name="theme-color" content="#F6F8FC">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/eye.png">
+<link rel="stylesheet" href="assets/room.css">
+<script src="assets/room.js"></script>
+<!-- Soul Studio™ v4 · The Room. Gate (Into the Eye) → Peace Within → Stressed? + doors → door. Preview: ?t=dawn|dusk  ?s=gate|breath|eye|doors|door -->
+</head>
+<body class="room">
+
+<!-- 1 · GATE: no question, only the invitation -->
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="rv">
-        <p class="eyebrow">Soul Studio™ · Peace Within</p>
-        <h1 class="grad-text">Restless?</h1>
-        <p class="promise">Peace is not found. It is restored.</p>
-        <p class="ladder">Body first. Breath next. Stillness follows.</p>
-        <a class="btn" href="#quiz">Find your place</a>
-        <span class="ctx">Four questions. One minute. A practice to begin with.</span>
-      </div>
-      <div class="rv" id="homeVideo"></div>
-    </div>
-  </section>
+<section class="screen" id="gate" aria-label="Take one breath with us">
+  <p class="from" id="from" hidden></p>
+  <div class="eye-wrap" id="eyeWrap">
+    <img id="spiral" src="assets/eye.png" alt="" width="347" height="347">
+    <div id="pupil" aria-hidden="true"></div>
+    <div class="pw"><span>Peace Within</span></div>
+  </div>
+  <p class="lead" id="lead" aria-live="polite">Take one breath with us.</p>
+  <p class="hint" id="hint">About a minute. Sound on, if you can.</p>
+  <button class="begin" id="begin">Begin</button>
+  <p class="result" id="result" aria-live="polite"></p>
+  <button class="quiet" id="skip">Skip</button>
+  <div class="hold-zone" id="hold" hidden aria-label="Hold while you breathe in, let go as you breathe out" role="button" tabindex="0"></div>
+</section>
 
-  <section id="states" class="alt ph-hide">
-    <div class="wrap">
-      <p class="eyebrow rv">Where you are</p>
-      <h2 class="rv">Restlessness has more than one face.</h2>
-      <p class="lead narrow rv">Some of us are heavy. Some of us cannot stop. Most of us move between the two. Which sounds like you today?</p>
-      <div class="states" id="stateCards"></div>
+<!-- 2 · STRESSED? + THE DOORS -->
+<section class="screen" id="doors" aria-label="Where to begin">
+  <img class="logo" src="assets/logo-horizontal.png" alt="Soul Studio, Peace Within" height="30">
+  <div class="col">
+    <h1>Stressed?</h1>
+    <p class="promise">Peace is not found. It is restored.</p>
+    <p class="method">Body first. Breath next. Stillness follows.</p>
+    <ul class="doors">
+      <li><button class="door" data-door="stiff"><i class="dot" aria-hidden="true"></i><span><span class="ph">My body feels stiff.</span><span class="sub">Slow to rise, sore to sit.</span></span></button></li>
+      <li><button class="door" data-door="mind"><i class="dot" aria-hidden="true"></i><span><span class="ph">My mind won’t switch off.</span><span class="sub">Can’t stop, can’t rest.</span></span></button></li>
+      <li><button class="door" data-door="tired"><i class="dot" aria-hidden="true"></i><span><span class="ph">I’m tired all the time.</span><span class="sub">Slept enough, still drained.</span></span></button></li>
+    </ul>
+    <button class="other" id="otherBtn" aria-expanded="false" aria-controls="otherBox">My problem isn’t listed here.</button>
+    <div class="otherbox" id="otherBox">
+      <form id="otherForm" novalidate>
+        <textarea class="field" rows="3" maxlength="280" placeholder="In a line or two. Please don’t share medical details." aria-label="Tell us what brings you here"></textarea>
+        <button class="btn" type="submit">Send</button>
+        <span class="fine">We read every one, to learn what to build next. Sending this means you agree we may store it.</span>
+      </form>
     </div>
-  </section>
 
-  <section id="library">
-    <div class="wrap">
-      <p class="eyebrow rv">The library</p>
-      <h2 class="rv">Every course. Episode one, free.</h2>
-      <p class="lead narrow rv">Eleven courses, each on one thing. Watch the first episode of any of them. Practise it today.</p>
-      <div class="filters rv" id="libFilters"></div>
-      <div id="rail"></div>
-      <p class="plain">Each episode comes with its notes, what to feel for, a practice tool and a card to keep.</p>
-    </div>
-  </section>
+    <a class="whole-link" href="whole.html">The whole of Soul Studio<span>The method, the daily class, courses, workshops, retreats, who teaches.</span></a>
 
-  <section id="quiz" class="alt">
-    <div class="wrap">
-      <p class="eyebrow center rv">Where to begin</p>
-      <h2 class="center rv">Four questions. Honest answers.</h2>
-      <div class="quiz rv" aria-live="polite">
-        <div class="progress"><i id="bar"></i></div>
-        <div class="qstep on" data-q="body"><h3>Is your body the thing in the way?</h3><div class="opts">
-          <button class="opt" data-a="yes">Yes. It feels tight, or it feels weak.</button><button class="opt" data-a="no">Not really. It is something else.</button></div></div>
-        <div class="qstep" data-q="energy"><h3>At the end of most days, your body is…</h3><div class="opts">
-          <button class="opt" data-a="low">Heavy. I could sleep anywhere.</button><button class="opt" data-a="high">Busy. It still wants to move.</button></div></div>
-        <div class="qstep" data-q="mind"><h3>And your mind is…</h3><div class="opts">
-          <button class="opt" data-a="foggy">Foggy. Slow to start, quick to switch off.</button><button class="opt" data-a="noisy">Noisy. It keeps talking after the lights go out.</button></div></div>
-        <div class="qstep" data-q="check"><h3>When you finally stop, what is left?</h3><div class="opts">
-          <button class="opt" data-a="tired">Tiredness.</button><button class="opt" data-a="wired">A buzz that will not settle.</button><button class="opt" data-a="empty">A list, done, and a quiet sense of “is that it”.</button></div></div>
-        <div class="qstep" data-q="result" id="result"></div>
+    <div class="share">
+      <button class="sendbtn" id="sendPW" aria-expanded="false" aria-controls="shareBox"><img src="assets/favicon-32.png" alt="" width="22" height="22">Send Peace Within to someone</button>
+      <div class="sharebox" id="shareBox">
+        <input class="field" id="myName" maxlength="30" autocomplete="given-name" placeholder="Your name (optional)" aria-label="Your name, optional">
+        <button class="btn" id="shareGo">Send it</button>
+        <span class="fine">They open to one breath, with your name on it.</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="path">
-    <div class="wrap">
-      <p class="eyebrow rv">Practise with us</p>
-      <h2 class="rv">Habits for little. Depth when you want it.</h2>
-      <p class="lead narrow rv">Daily practice should never be expensive. A focused course costs more, and pays you back for every day you show up.</p>
-      <div class="tiers">
-        <div class="tier rv"><p class="tag">Start here</p><h3>Free</h3><p class="price">₹0</p><p class="per">Always</p>
-          <ul><li>A ten-minute practice for your state</li><li>One live class every week</li><li>Episode one of every course</li></ul>
-          <a class="btn ghost" href="free.html">Start free</a><span class="ctx">No card. Leave any time.</span></div>
-        <div class="tier key rv"><p class="tag">The daily habit</p><h3>Live membership</h3><p class="price">₹1,000 <small>/ month</small></p><p class="per">₹3,000 for the first three months · GST included</p>
-          <ul><li>A live class every day, morning or evening</li><li>Small classes, so you are seen and corrected</li><li><strong>Attend 80% in three months, and the fourth is free</strong></li></ul>
-          <a class="btn" href="membership.html">See the class</a><span class="ctx">Three months, then month by month.</span></div>
-        <div class="tier rv"><p class="tag">Pointed work</p><h3>Courses</h3><p class="price">₹5,001 <small>· 21 days</small></p><p class="per">₹10,001 · 48 days · GST included</p>
-          <ul><li>One problem, one course, every day</li><li>Recorded, so you practise at your hour</li><li><strong>₹100 back for every day in a row</strong></li></ul>
-          <a class="btn ghost" href="courses.html">See the courses</a><span class="ctx">Six for the body. Three for the breath. Two for stillness.</span></div>
-      </div>
-      <p class="plain">Every price includes GST. No ₹999 tricks, no hidden fees. What you see is what you pay.</p>
-    </div>
-  </section>
-
-  <section class="alt ph-hide">
-    <div class="wrap reward">
-      <div class="rv"><p class="eyebrow">Paid to practise</p><h2>Show up. Get paid back.</h2>
-        <p class="lead">Every day in a row you practise a course, ₹100 comes back to you.</p>
-        <ul class="rules"><li>Practise, then check in. That day earns ₹100.</li><li>Miss a day, and earning stops for that course. What you earned stays yours.</li><li>It comes back as credit for your membership or next course. Want cash instead? Ask, and it is refunded.</li></ul>
-        <p class="plain"><strong>The habit is the reward.</strong> The money only keeps count.</p></div>
-      <div class="rv" id="calc"></div>
-    </div>
-  </section>
-
-  <section id="deeper">
-    <div class="wrap">
-      <p class="eyebrow rv">Go deeper</p>
-      <h2 class="rv">Three days. A few days away. The reasons why.</h2>
-      <div class="cards">
-        <div class="wcard rv"><div class="meta"><span>Online · 3 days · live</span></div><h3>Workshops</h3><p class="sub">One state, three days, live. Long enough to change a habit.</p>
-          <a class="btn ghost" href="workshops.html" style="align-self:flex-start;margin-top:auto">See the workshops</a><span class="ctx">Switch off · Wake up · Sit still · Props at home</span></div>
-        <div class="wcard rv"><div class="meta"><span>In person · near Bangalore</span></div><h3>Retreats</h3><p class="sub">Go away. Come back with a practice strong enough to carry home.</p>
-          <a class="btn ghost" href="retreats.html" style="align-self:flex-start;margin-top:auto">See the retreats</a><span class="ctx">A weekend, or five days.</span></div>
-        <div class="wcard rv"><div class="meta"><span>Know more</span></div><h3>Why we practise this way</h3><p class="sub">Every practice has a reason. The body, the breath, science and the classical texts, on one question at a time.</p>
-          <a class="btn ghost" href="hub.html" style="align-self:flex-start;margin-top:auto">Ask a question</a><span class="ctx">Ten questions open. More each month.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap about">
-      <div class="rv"><p class="eyebrow">Who teaches</p><h2>R Srinath</h2><p class="lead">Practising since seventeen. Teaching what was tested on himself first.</p></div>
-      <div class="rv"><p class="ph-hide" style="color:var(--ink-soft);margin-bottom:22px">Srinath left corporate marketing in 2024 to build Soul Studio. The method draws on daily Iyengar-based, props-supported yoga, breath work and long sitting practice. Nothing reaches you that he has not walked himself.</p>
-        <ul class="creds"><li>Daily practice in the Iyengar tradition</li><li>Advanced Teacher Training, The Yoga Institute, 2025</li><li>Sivananda Teacher Training, 2024</li><li>Three Vipassana courses, Goenka tradition</li><li>Sitting practice since the age of seventeen</li></ul></div>
-    </div>
-  </section>
+<!-- 3 · A DOOR (no dead ends) -->
+<section class="screen" id="door" aria-label="Your practice">
+  <button class="back" id="back">Back</button>
+  <div class="col">
+    <h2 id="dPh"></h2><p class="sub2" id="dSub"></p>
+    <p class="yours">Ten minutes. Only yours.</p>
+    <p class="say" id="dWhat"></p>
+    <p class="say">Your first practice arrives on WhatsApp this week.</p>
+    <div class="cap" id="doorCap"></div>
+    <a class="whole-link" href="whole.html">The whole of Soul Studio<span>Everything we offer, on one page.</span></a>
+  </div>
+</section>
 </main>
-<script src="assets/data.js"></script><script src="assets/ss.js"></script>
-<script>
-const {chrome,reveal,gate,videoBlock,library,reward,$,$$,esc,course}=SSUI, D=SS;
-chrome("home"); gate();
-videoBlock($("#homeVideo"), D.pageVideos.home, {next:{href:"free.html",label:"Start free",ctx:"A ten-minute practice and one live class a week. No card."}});
-$("#stateCards").innerHTML=[5,1,2,3,4].map(n=>`<button class="state rv" data-s="${n}">${esc(D.states[n])}</button>`).join("");
-$("#libFilters").innerHTML=`<button class="chip on" data-f="">All</button>`+D.layers.map(l=>`<button class="chip" data-f="${l.id}">${l.name} · ${l.n}</button>`).join("");
-$$("#libFilters .chip").forEach(c=>c.onclick=()=>{ $$("#libFilters .chip").forEach(x=>x.classList.toggle("on",x===c)); library($("#rail"),"rail",c.dataset.f||null); });
-library($("#rail"),"rail"); reward($("#calc"));
 
-/* quiz → state → matching free episodes */
-const R={5:["Tight is a body guarding. Weak is a body with nothing to lean on.","Support first. Effort later."],1:["Rest has not reached you. More sleep alone does not fix that.","Rest restores. Movement wakes."],
- 2:["Your mind is doing its work, like a heart beats. Are you?","The body slows the mind. Never the other way round."],3:["Then we do not start by sitting.","Move first. Stillness follows."],4:["The list keeps going. You are allowed to stop before it does.","Done is not the same as whole."]};
-const steps=$$(".qstep"), bar=$("#bar"); let ans={};
-const show=n=>{steps.forEach(s=>s.classList.toggle("on",s.dataset.q===n)); bar.style.width={body:"10%",energy:"35%",mind:"60%",check:"85%",result:"100%"}[n];};
-function result(n){ $("#result").innerHTML=`<p class="eyebrow">Where you are</p><p class="phrase">${esc(D.states[n])}</p><p style="color:var(--ink-soft)">${R[n][0]}</p>
-  <p style="font-weight:600;margin:16px 0 22px">${R[n][1]}</p><p class="tag">Start with these, free</p><div id="qlib"></div>
-  <button class="chip" style="margin-top:16px" onclick="restart()">Answer again</button>`; show("result"); library($("#qlib"),"rail",n); }
-window.restart=()=>{ans={};show("body");};
-$$(".opt").forEach(b=>b.onclick=()=>{const q=b.closest(".qstep").dataset.q; ans[q]=b.dataset.a;
-  if(q==="body") return ans.body==="yes"?result(5):show("energy"); if(q==="energy") return show("mind"); if(q==="mind") return show("check");
-  result(ans.energy==="low"?(ans.mind==="noisy"||ans.check==="wired"?2:1):(ans.mind==="noisy"&&ans.check!=="empty"?3:4)); });
-$$(".state").forEach(b=>b.onclick=()=>{ result(+b.dataset.s); $("#quiz").scrollIntoView(); });
-show("body"); reveal();
+<script>
+const $ = s => document.querySelector(s);
+const q = new URLSearchParams(location.search);
+const show = id => document.querySelectorAll(".screen").forEach(s => { const on = s.id === id; s.classList.toggle("on", on); s.setAttribute("aria-hidden", on ? "false" : "true"); });
+const spiral = $("#spiral"), lead = $("#lead"), hint = $("#hint");
+const say = (a, b) => { lead.style.opacity = 0; hint.style.opacity = 0; setTimeout(() => { lead.textContent = a; hint.textContent = b || ""; lead.style.opacity = 1; hint.style.opacity = 1; }, 700); };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+/* "<Name> sent you Peace Within." */
+(function(){ const raw = (q.get("from") || "").replace(/[^\p{L}\p{M} .'-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 30);
+  if(raw){ const f = $("#from"); f.textContent = raw + " sent you Peace Within."; f.hidden = false; } })();
+
+/* the bell: two soft tones */
+let ac; function bell(){ try{ ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+  [[528,.16],[792,.07]].forEach(([fr,v]) => { const o = ac.createOscillator(), g = ac.createGain(); o.type = "sine"; o.frequency.value = fr;
+    g.gain.setValueAtTime(0, ac.currentTime); g.gain.linearRampToValueAtTime(v, ac.currentTime + .03); g.gain.exponentialRampToValueAtTime(.0001, ac.currentTime + 5);
+    o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + 5.2); }); }catch(e){} }
+
+/* natural breaths: hold the screen while breathing in, let go to breathe out */
+function measure(){ return new Promise(res => { const z = $("#hold"); z.hidden = false; let lastDown = 0, cycles = [], idle;
+  const done = v => { z.hidden = true; clearTimeout(idle); z.onpointerdown = z.onpointerup = z.onkeydown = z.onkeyup = null; res(v); };
+  const down = () => { const now = performance.now(); if(lastDown) cycles.push(now - lastDown); lastDown = now;
+    spiral.style.transitionDuration = "3000ms"; spiral.style.transform = "scale(1.14) rotate(-30deg)"; clearTimeout(idle); idle = setTimeout(() => done(null), 15000);
+    if(cycles.length >= 2) done(60000 / ((cycles[0] + cycles[1]) / 2)); };
+  const up = () => { spiral.style.transitionDuration = "3500ms"; spiral.style.transform = "scale(.9) rotate(0deg)"; };
+  idle = setTimeout(() => done(null), 12000);
+  z.onpointerdown = down; z.onpointerup = up;
+  z.onkeydown = e => { if((e.key === " " || e.key === "Enter") && !e.repeat){ e.preventDefault(); down(); } };
+  z.onkeyup = e => { if(e.key === " " || e.key === "Enter") up(); };
+  z.focus();
+}); }
+
+async function ritual(){
+  bell(); $("#begin").style.display = "none"; $("#from").hidden = true;
+  say("Breathe as you are.", "Hold the screen as you breathe in. Let go as you breathe out.");
+  const natural = await measure();
+  const plan = [[4000,5000],[4500,6000],[5000,7000],[5000,8000]];
+  for(const [a,b] of plan){ say("Breathe in.", "Let the spiral open.");
+    spiral.style.transitionDuration = a + "ms"; spiral.style.transform = "scale(1.14) rotate(-40deg)"; await wait(a);
+    say("Breathe out.", "Let it come home."); spiral.style.transitionDuration = b + "ms"; spiral.style.transform = "scale(.9) rotate(0deg)"; await wait(b); }
+  lead.style.opacity = 0; hint.style.opacity = 0; $("#skip").style.opacity = 0;
+  $("#gate").classList.add("eye-open"); bell();
+  const last = 60000 / (plan.at(-1)[0] + plan.at(-1)[1]);
+  $("#result").innerHTML = natural && natural > last + 1
+    ? `You arrived breathing <b>${Math.round(natural)}</b> times a minute.<br>These last breaths were <b>${Math.round(last)}</b>.`
+    : `Five slow breaths. That is where it starts.`;
+  await wait(7000); show("doors"); $("#doors h1").focus?.();
+}
+$("#begin").onclick = ritual;
+$("#skip").onclick = () => show("doors");
+
+/* doors */
+const D = {
+  stiff: ["My body feels stiff.", "Slow to rise, sore to sit.", "We start where it is stiff, with support, so the body can let go. Then the breath. Then a few still minutes."],
+  mind:  ["My mind won’t switch off.", "Can’t stop, can’t rest.", "We start with the body, to use up the buzz. Then the breath slows. Then the quiet comes."],
+  tired: ["I’m tired all the time.", "Slept enough, still drained.", "We start by waking the body, gently. Then a breath that lifts. Then rest that restores."]
+};
+document.querySelectorAll(".door").forEach(b => b.onclick = () => { const k = b.dataset.door, d = D[k];
+  $("#dPh").textContent = d[0]; $("#dSub").textContent = d[1]; $("#dWhat").textContent = d[2];
+  ssCapture($("#doorCap"), "door:" + k, {btn: "Send me the practice"}); show("door"); });
+$("#back").onclick = () => show("doors");
+
+/* my problem isn't listed here */
+$("#otherBtn").onclick = e => { const on = $("#otherBox").classList.toggle("on"); e.currentTarget.setAttribute("aria-expanded", on); if(on) $("#otherBox textarea").focus(); };
+$("#otherForm").onsubmit = e => { e.preventDefault(); const t = $("#otherBox textarea").value.trim(); if(!t) return;
+  ssCollect("", "unlisted: " + t.slice(0, 280));
+  $("#otherBox").innerHTML = SS_CRISIS.test(t) ? `<p class="help">${SS_HELP}</p>` : `<p class="done">Thank you. We read every one.<br><span>Peace Within</span></p>`; };
+
+/* send Peace Within */
+$("#sendPW").onclick = e => { const on = $("#shareBox").classList.toggle("on"); e.currentTarget.setAttribute("aria-expanded", on); };
+$("#shareGo").onclick = () => { const n = $("#myName").value.replace(/[^\p{L}\p{M} .'-]/gu, "").trim().slice(0, 30);
+  const url = "https://mysoulstudio.in/" + (n ? "?from=" + encodeURIComponent(n) : "");
+  const t = "I took one breath and thought of you. Take one with me. Peace Within. " + url;
+  if(navigator.share) navigator.share({text: t}).catch(() => {}); else window.open("https://wa.me/?text=" + encodeURIComponent(t), "_blank", "noopener"); };
+
+/* preview states (?s=) */
+const s = q.get("s");
+if(s === "doors" || s === "door"){ show("doors"); if(s === "door") document.querySelector('.door[data-door="mind"]').click(); }
+else { show("gate");
+  if(s === "breath"){ $("#begin").style.display = "none"; lead.textContent = "Breathe in."; hint.textContent = "Let the spiral open."; spiral.style.transitionDuration = "0s"; spiral.style.transform = "scale(1.14) rotate(-40deg)"; }
+  if(s === "eye"){ $("#begin").style.display = "none"; lead.style.opacity = 0; hint.style.opacity = 0; $("#skip").style.opacity = 0; $("#gate").classList.add("eye-open"); $("#result").innerHTML = "You arrived breathing <b>14</b> times a minute.<br>These last breaths were <b>4</b>."; } }
 </script>
-</body></html>
+</body>
+</html>

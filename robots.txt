@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mysoulstudio.in/sitemap.xml
